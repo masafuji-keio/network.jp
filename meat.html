@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>お肉の部位図鑑｜網の上の宇宙</title>
+<style>
+  :root {
+    --bg-dark: #120907;
+    --bg-card: #1f100c;
+    --fire-red: #d92b2b;
+    --ember-orange: #f26419;
+    --gold-fat: #f6ae2d;
+    --text-main: #f5ebe6;
+    --text-muted: #c4b2aa;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    line-height: 1.8;
+  }
+  header {
+    background: linear-gradient(180deg, #3b0d06 0%, var(--bg-dark) 100%);
+    border-bottom: 2px solid var(--fire-red);
+    padding: 2.2rem 1.5rem 1.5rem;
+    text-align: center;
+  }
+  header h1 { font-size: 2rem; color: #fff; text-shadow: 0 0 15px rgba(242, 100, 25, 0.7); }
+  nav {
+    background-color: #1a0b08;
+    border-bottom: 1px solid #3d1c14;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+  nav a {
+    display: block;
+    padding: 1rem 1.4rem;
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: bold;
+  }
+  nav a:hover, nav a.active { background-color: var(--fire-red); color: #fff; }
+  main { max-width: 960px; margin: 0 auto; padding: 2rem 1.5rem; }
+  .breadcrumb { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem; }
+  .breadcrumb a { color: var(--gold-fat); text-decoration: none; }
+  .page-intro { margin-bottom: 2.5rem; border-left: 4px solid var(--fire-red); padding-left: 1rem; }
+  .meat-item {
+    background-color: var(--bg-card);
+    border: 1px solid #3d1c14;
+    border-radius: 8px;
+    padding: 1.8rem;
+    margin-bottom: 1.8rem;
+  }
+  .meat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #4a1e13;
+    padding-bottom: 0.8rem;
+    margin-bottom: 1rem;
+  }
+  .meat-header h2 { color: var(--gold-fat); font-size: 1.5rem; }
+  .tag {
+    background-color: #3b130a;
+    border: 1px solid var(--ember-orange);
+    color: var(--ember-orange);
+    font-size: 0.8rem;
+    padding: 0.2rem 0.7rem;
+    border-radius: 20px;
+    font-weight: bold;
+  }
+  .specs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    background-color: #160a07;
+    padding: 0.8rem 1rem;
+    border-radius: 6px;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+  }
+  .specs span strong { color: var(--ember-orange); }
+  .next-nav {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 3rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .btn {
+    background: linear-gradient(90deg, var(--fire-red), var(--ember-orange));
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+  }
+  footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    border-top: 1px solid #331710;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>お肉の部位図鑑</h1>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="index.html">トップ（焼肉宣言）</a></li>
+    <li><a href="meat.html" class="active">お肉の部位図鑑</a></li>
+    <li><a href="side.html">名脇役・サイドメニュー</a></li>
+    <li><a href="guide.html">極上の焼き方・作法</a></li>
+  </ul>
+</nav>
+
+<main>
+  <div class="breadcrumb"><a href="index.html">トップ</a> &gt; お肉の部位図鑑</div>
+
+  <div class="page-intro">
+    <p>牛一頭から生まれる多様な部位は、それぞれまったく異なる人格と物語を持っている。脂の甘みに酔いしれるか、赤身の深いコクを噛み締めるか。各部位の真価を知れば、焼肉はさらに深くなる。</p>
+  </div>
+
+  <article class="meat-item">
+    <div class="meat-header">
+      <h2>1. タン（牛舌）｜開幕を告げる誇り高き先鋒</h2>
+      <span class="tag">推奨：塩・レモン</span>
+    </div>
+    <p>焼肉の幕開けは、やはりタン塩でなければならない。特有のサクッとした歯切れと、噛むほどに溢れる上品な肉汁は他の部位では決して代用できない。根元に近い「タン元」は驚くほど柔らかくトロける脂を持ち、先端に向かうほど引き締まった食感になる。片面をしっかり焼き、表面に肉汁が浮いてきたら裏返してサッと炙るのが鉄則だ。</p>
+    <div class="specs">
+      <span><strong>脂の濃厚さ：</strong>★★★☆☆</span>
+      <span><strong>焼き加減：</strong>ミディアム（片面重視）</span>
+      <span><strong>相棒：</strong>刻みネギ・レモン汁</span>
+    </div>
+  </article>
+
+  <article class="meat-item">
+    <div class="meat-header">
+      <h2>2. カルビ（バラ肉）｜焼肉の王道にして背徳の甘み</h2>
+      <span class="tag">推奨：濃厚タレ</span>
+    </div>
+    <p>韓国語で「あばら」を意味する、焼肉界の絶対的エース。赤身と脂身が美しい層を成し、網の上で熱せられることで脂が溶け出し、甘い香りの煙を纏う。甘辛い醤油ベースのタレをたっぷり絡め、焼きたてを白米の上にワンバウンドさせた瞬間、人類が到達できる幸福の頂点が見える。中落ちカルビやカイノミなど、派生部位の奥深さも魅力。</p>
+    <div class="specs">
+      <span><strong>脂の濃厚さ：</strong>★★★★★</span>
+      <span><strong>焼き加減：</strong>ミディアム〜ウェルダン（香ばしく）</span>
+      <span><strong>相棒：</strong>大盛り白米・サンチュ</span>
+    </div>
+  </article>
+
+  <article class="meat-item">
+    <div class="meat-header">
+      <h2>3. ハラミ（横隔膜）｜赤身の顔をした至高の内臓</h2>
+      <span class="tag">推奨：タレ・わさび醤油</span>
+    </div>
+    <p>見た目は極上の赤身肉でありながら、分類上は「内臓（ホルモン）」に属する奇跡の部位。筋繊維が柔らかく、噛み締めるたびに濃厚で野性味のある肉の旨味が爆発する。カルビほど脂が重くないため、何枚でも食べ続けられる魔力を持つ。横隔膜の背中側である「サガリ」はさらにあっさりとしており、肉本来の味を堪能したい日に最適だ。</p>
+    <div class="specs">
+      <span><strong>脂の濃厚さ：</strong>★★★☆☆</span>
+      <span><strong>焼き加減：</strong>ミディアム（中心まで温める）</span>
+      <span><strong>相棒：</strong>ニンニク醤油・白米</span>
+    </div>
+  </article>
+
+  <article class="meat-item">
+    <div class="meat-header">
+      <h2>4. ロース（肩〜腰の背肉）｜きめ細やかな気品と奥行き</h2>
+      <span class="tag">推奨：サッと炙り・タレ</span>
+    </div>
+    <p>「ロースト（焼く）に適した肉」を語源に持つ正統派。きめ細かい肉質と上品なサシが特徴で、焼きすぎると硬くなってしまう繊細さを持つ。薄切りのロースなら、網の上で数秒ずつ両面を炙り、まだ少しピンク色が残るうちに口へ運ぶのが至高。リブロースやサーロインといった高級部位もこの系譜に連なり、口の中で雪のように溶けていく。</p>
+    <div class="specs">
+      <span><strong>脂の濃厚さ：</strong>★★★★☆</span>
+      <span><strong>焼き加減：</strong>レア〜ミディアムレア</span>
+      <span><strong>相棒：</strong>卵黄ダレ・ワサビ</span>
+    </div>
+  </article>
+
+  <article class="meat-item">
+    <div class="meat-header">
+      <h2>5. ホルモン（シマチョウ・マルチョウ・ミノ等）｜噛むほどに広がる職人芸の世界</h2>
+      <span class="tag">推奨：味噌ダレ・塩</span>
+    </div>
+    <p>かつて「放るもん（捨てるもの）」と呼ばれていたとは信じがたい、旨味の宝庫。大腸である「シマチョウ」は皮目をパリッと焼き上げ、プルプルの脂を半透明に整えるのが快感。小腸の「マルチョウ」は口の中で甘い脂が弾け、第一胃の「ミノ」は貝柱のようなコリコリ食感を楽しめる。丁寧な下処理が施されたホルモンは臭みが一切なく、焼肉の後半戦を熱く盛り上げる。</p>
+    <div class="specs">
+      <span><strong>脂の濃厚さ：</strong>★★★★★（部位による）</span>
+      <span><strong>焼き加減：</strong>ウェルダン（皮目8割・脂側2割）</span>
+      <span><strong>相棒：</strong>特製味噌ダレ・一味唐辛子</span>
+    </div>
+  </article>
+
+  <article class="meat-item">
+    <div class="meat-header">
+      <h2>6. 希少部位・赤身（ミスジ・イチボ・ランプ等）｜現代焼肉の芸術品</h2>
+      <span class="tag">推奨：岩塩・ワサビ</span>
+    </div>
+    <p>肩甲骨の裏側からわずかしか取れない「ミスジ」は、木の葉のような美しいサシとゼラチン質の食感が特徴。お尻周りの「イチボ」は霜降りと赤身のバランスが絶妙で、「ランプ」は驚くほど柔らかく上品な赤身の旨味を誇る。タレに頼らず、少量の塩とワサビだけで肉そのもののポテンシャルと対話したい。</p>
+    <div class="specs">
+      <span><strong>脂の濃厚さ：</strong>★★★☆☆</span>
+      <span><strong>焼き加減：</strong>ミディアムレア</span>
+      <span><strong>相棒：</strong>粗塩・本わさび</span>
+    </div>
+  </article>
+
+  <div class="next-nav">
+    <a href="index.html" class="btn">← トップへ戻る</a>
+    <a href="side.html" class="btn">次へ：名脇役・サイドメニュー →</a>
+  </div>
+</main>
+
+<footer>
+  <p>網の上の宇宙 - YAKINIKU PASSION ARCHIVE</p>
+</footer>
+
+</body>
+</html>
