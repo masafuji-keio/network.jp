@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>名脇役・サイドメニュー｜網の上の宇宙</title>
+<style>
+  :root {
+    --bg-dark: #120907;
+    --bg-card: #1f100c;
+    --fire-red: #d92b2b;
+    --ember-orange: #f26419;
+    --gold-fat: #f6ae2d;
+    --text-main: #f5ebe6;
+    --text-muted: #c4b2aa;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    line-height: 1.8;
+  }
+  header {
+    background: linear-gradient(180deg, #3b0d06 0%, var(--bg-dark) 100%);
+    border-bottom: 2px solid var(--fire-red);
+    padding: 2.2rem 1.5rem 1.5rem;
+    text-align: center;
+  }
+  header h1 { font-size: 2rem; color: #fff; text-shadow: 0 0 15px rgba(242, 100, 25, 0.7); }
+  nav {
+    background-color: #1a0b08;
+    border-bottom: 1px solid #3d1c14;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+  nav a {
+    display: block;
+    padding: 1rem 1.4rem;
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: bold;
+  }
+  nav a:hover, nav a.active { background-color: var(--fire-red); color: #fff; }
+  main { max-width: 960px; margin: 0 auto; padding: 2rem 1.5rem; }
+  .breadcrumb { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem; }
+  .breadcrumb a { color: var(--gold-fat); text-decoration: none; }
+  .section-title {
+    color: var(--ember-orange);
+    font-size: 1.5rem;
+    border-bottom: 2px solid #4a1e13;
+    padding-bottom: 0.5rem;
+    margin: 2.5rem 0 1.5rem;
+  }
+  .side-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+  .side-card {
+    background-color: var(--bg-card);
+    border: 1px solid #3d1c14;
+    border-radius: 8px;
+    padding: 1.5rem;
+  }
+  .side-card h3 {
+    color: var(--gold-fat);
+    font-size: 1.25rem;
+    margin-bottom: 0.6rem;
+  }
+  .role-badge {
+    display: inline-block;
+    font-size: 0.78rem;
+    background-color: #2e140e;
+    color: #ff9e7d;
+    padding: 0.15rem 0.6rem;
+    border-radius: 4px;
+    margin-bottom: 0.8rem;
+    border: 1px solid #59261b;
+  }
+  .combo-box {
+    background: linear-gradient(135deg, #2b110b, #1a0b08);
+    border: 1px solid var(--gold-fat);
+    border-radius: 8px;
+    padding: 1.8rem;
+    margin-top: 3rem;
+  }
+  .combo-box h3 { color: var(--gold-fat); margin-bottom: 0.8rem; }
+  .next-nav {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 3rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .btn {
+    background: linear-gradient(90deg, var(--fire-red), var(--ember-orange));
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+  }
+  footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    border-top: 1px solid #331710;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>名脇役・サイドメニュー</h1>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="index.html">トップ（焼肉宣言）</a></li>
+    <li><a href="meat.html">お肉の部位図鑑</a></li>
+    <li><a href="side.html" class="active">名脇役・サイドメニュー</a></li>
+    <li><a href="guide.html">極上の焼き方・作法</a></li>
+  </ul>
+</nav>
+
+<main>
+  <div class="breadcrumb"><a href="index.html">トップ</a> &gt; 名脇役・サイドメニュー</div>
+
+  <p>肉だけでは焼肉は完成しない。口の中をリセットする発酵の酸味、脂を受け止める瑞々しい葉野菜、そして最後にすべてを包み込むスープと麺。サイドメニューこそ、焼肉という交響曲の指揮者である。</p>
+
+  <h2 class="section-title">第1楽章：前菜・名サポーター陣</h2>
+  <div class="side-grid">
+    <article class="side-card">
+      <h3>🥬 キムチ（白菜・カクテキ・オイキムチ）</h3>
+      <span class="role-badge">役割：食欲点火・口内リセット</span>
+      <p>肉が焼けるまでの待ち時間を至福に変え、脂が濃厚になった口の中を乳酸発酵の酸味と唐辛子の辛味で鮮やかにリセットする。白菜の甘み、大根（カクテキ）のポリポリ感、キュウリ（オイキムチ）の清涼感——盛り合わせで頼めば無敵の布陣となる。</p>
+    </article>
+
+    <article class="side-card">
+      <h3>🥗 ナムル盛り合わせ</h3>
+      <span class="role-badge">役割：ごま油の香りと野菜の補給</span>
+      <p>豆もやし、ほうれん草、ゼンマイ、大根なます。それぞれ異なる味付けと食感を持つ野菜たちが、ごま油とニンニクの香りを纏って一皿に集結する。肉の合間に箸を伸ばすことで、罪悪感すらも消え去る優しさを持つ。</p>
+    </article>
+
+    <article class="side-card">
+      <h3>🌿 サンチュ（包み菜）</h3>
+      <span class="role-badge">役割：無限ループを生み出す器</span>
+      <p>焼きたてのカルビやサムギョプサル、コチュジャン、ニンニク、そして少量のキムチを一緒に包み込んで一口で頬張る。シャキッとした瑞々しさが肉の熱い脂を包み込み、「あと10枚いける」という錯覚をもたらす魔法の葉。</p>
+    </article>
+  </div>
+
+  <h2 class="section-title">第2楽章：もう一つの主役・ご飯もの</h2>
+  <div class="side-grid">
+    <article class="side-card">
+      <h3>🍚 白米（ライス）</h3>
+      <span class="role-badge">役割：タレと肉汁の唯一の受け皿</span>
+      <p>サイドメニューと呼ぶことすらおこがましい、焼肉のもう一人の主役。炊きたてで粒の立った白米に、タレを纏った肉を一度着地（ワンバウンド）させる。茶色いタレが染み込んだ米粒をかき込む瞬間こそ、焼肉の醍醐味そのものだ。</p>
+    </article>
+
+    <article class="side-card">
+      <h3>🥘 石焼ビビンバ</h3>
+      <span class="role-badge">役割：香ばしいお焦げのエンターテインメント</span>
+      <p>熱々に焼けた石鍋の中で、ナムル・肉味噌・卵黄・コチュジャンが混ざり合う音と香り。鍋肌に押し付けて作るカリカリの「お焦げ」は、焼肉の終盤に新たな食欲を呼び覚ます。</p>
+    </article>
+
+    <article class="side-card">
+      <h3>🍲 クッパ（カルビクッパ・テグタンクッパ）</h3>
+      <span class="role-badge">役割：旨味スープと米の完全融合</span>
+      <p>牛骨や肉の旨味が溶け出したスープにご飯を投入した韓国の雑炊。特にホロホロに煮込まれた牛肉と野菜が入った旨辛のカルビクッパは、体の中から温まり、満足感のピークを演出する。</p>
+    </article>
+  </div>
+
+  <h2 class="section-title">第3楽章：フィナーレを飾るスープと麺</h2>
+  <div class="side-grid">
+    <article class="side-card">
+      <h3>🍜 冷麺（盛岡冷麺・韓国冷麺）</h3>
+      <span class="role-badge">役割：極上のクールダウンと〆の美学</span>
+      <p>熱気と煙に包まれた焼肉のフィナーレを飾る最高の締めくくり。キンキンに冷えた牛骨ベースの澄んだスープ、強いコシと弾力を持つ麺、そしてスイカやリンゴ、キムチの酸味。お酢をひと回し入れれば、さっきまで満腹だったはずの胃袋にスルスルと収まっていく。</p>
+    </article>
+
+    <article class="side-card">
+      <h3>🥣 スープ（ワカメスープ・玉子スープ・ユッケジャン）</h3>
+      <span class="role-badge">役割：胃腸への労りと余韻の演出</span>
+      <p>ごま油が香る王道のワカメスープ、ふんわり溶き卵が優しい玉子スープ、そして牛肉とゼンマイを煮込んだ濃厚辛口のユッケジャンスープ。食事の最初から最後まで寄り添い、焼肉の余韻を美しく締めくくる。</p>
+    </article>
+  </div>
+
+  <div class="combo-box">
+    <h3>🔥 情熱の黄金コンボ提案：「サンチュ・ロール・スペシャル」</h3>
+    <p>サンチュの上に、①少量の白米 → ②焼きたてのタレカルビ → ③豆もやしナムル → ④白菜キムチ → ⑤コチュジャンを乗せて一気に包む。温と冷、甘みと辛み、柔らかさとシャキシャキ感が口の中で同時に爆発する究極の食べ方だ。</p>
+  </div>
+
+  <div class="next-nav">
+    <a href="meat.html" class="btn">← 前へ：お肉の部位図鑑</a>
+    <a href="guide.html" class="btn">次へ：極上の焼き方・作法 →</a>
+  </div>
+</main>
+
+<footer>
+  <p>網の上の宇宙 - YAKINIKU PASSION ARCHIVE</p>
+</footer>
+
+</body>
+</html>
