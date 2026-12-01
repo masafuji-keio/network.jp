@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>網の上の宇宙｜焼肉愛を語り尽くす専門サイト</title>
+<style>
+  :root {
+    --bg-dark: #120907;
+    --bg-card: #1f100c;
+    --fire-red: #d92b2b;
+    --ember-orange: #f26419;
+    --gold-fat: #f6ae2d;
+    --text-main: #f5ebe6;
+    --text-muted: #c4b2aa;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    line-height: 1.8;
+  }
+  header {
+    background: linear-gradient(180deg, #3b0d06 0%, var(--bg-dark) 100%);
+    border-bottom: 2px solid var(--fire-red);
+    padding: 3rem 1.5rem 2rem;
+    text-align: center;
+  }
+  header h1 {
+    font-size: 2.4rem;
+    letter-spacing: 0.12em;
+    color: #fff;
+    text-shadow: 0 0 18px rgba(242, 100, 25, 0.8);
+  }
+  header p {
+    color: var(--gold-fat);
+    font-weight: bold;
+    margin-top: 0.5rem;
+    letter-spacing: 0.08em;
+  }
+  nav {
+    background-color: #1a0b08;
+    border-bottom: 1px solid #3d1c14;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+  nav a {
+    display: block;
+    padding: 1rem 1.4rem;
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s, color 0.2s;
+  }
+  nav a:hover, nav a.active {
+    background-color: var(--fire-red);
+    color: #fff;
+  }
+  main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem;
+  }
+  .hero-manifesto {
+    background: radial-gradient(circle at top, #2e130c, var(--bg-card));
+    border: 1px solid #4a1e13;
+    border-left: 6px solid var(--ember-orange);
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 3rem;
+  }
+  .hero-manifesto h2 {
+    color: var(--ember-orange);
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+  }
+  .card {
+    background-color: var(--bg-card);
+    border: 1px solid #3d1c14;
+    border-radius: 8px;
+    padding: 1.8rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s, border-color 0.2s;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    border-color: var(--ember-orange);
+  }
+  .card h3 {
+    color: var(--gold-fat);
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+    border-bottom: 1px dashed #4a1e13;
+    padding-bottom: 0.5rem;
+  }
+  .card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+  }
+  .btn {
+    display: inline-block;
+    text-align: center;
+    background: linear-gradient(90deg, var(--fire-red), var(--ember-orange));
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.75rem 1.2rem;
+    border-radius: 4px;
+    letter-spacing: 0.05em;
+  }
+  .btn:hover { opacity: 0.9; }
+  .three-pillars {
+    background-color: #180c09;
+    border-radius: 8px;
+    padding: 2rem;
+    border: 1px solid #331710;
+  }
+  .three-pillars h2 {
+    text-align: center;
+    color: var(--gold-fat);
+    margin-bottom: 1.5rem;
+  }
+  .pillar-list {
+    list-style: none;
+  }
+  .pillar-list li {
+    margin-bottom: 1rem;
+    padding-left: 1.5rem;
+    position: relative;
+  }
+  .pillar-list li::before {
+    content: "🔥";
+    position: absolute;
+    left: 0;
+  }
+  footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    border-top: 1px solid #331710;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>網の上の宇宙</h1>
+  <p>〜 一枚の肉と炭火に人生を懸ける、情熱の焼肉論 〜</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="index.html" class="active">トップ（焼肉宣言）</a></li>
+    <li><a href="meat.html">お肉の部位図鑑</a></li>
+    <li><a href="side.html">名脇役・サイドメニュー</a></li>
+    <li><a href="guide.html">極上の焼き方・作法</a></li>
+  </ul>
+</nav>
+
+<main>
+  <section class="hero-manifesto">
+    <h2>なぜ、私たちは焼肉にこれほど心を奪われるのか？</h2>
+    <p>
+      トングを握った瞬間、日常の喧騒は遠のく。熱を帯びた鉄網の上に肉が着地した瞬間の「ジュウッ」という咆哮、立ち昇る香ばしい煙、そして脂が溶け出して炎が揺らめく光景——焼肉は単なる食事ではない。それは、素材と火と人間が織りなす<strong>「ライブ・エンターテインメント」</strong>である。
+    </p>
+    <p style="margin-top: 1rem;">
+      このサイトでは、王道のカルビから通好みのホルモン、さらには肉の魅力を何倍にも引き上げる名脇役のサイドメニュー、そして一枚の肉を最高到達点へ導く焼きの哲学まで、尽きることのない焼肉愛を語り尽くす。
+    </p>
+  </section>
+
+  <section class="grid">
+    <article class="card">
+      <div>
+        <h3>🥩 お肉の部位図鑑</h3>
+        <p>カルビ・ハラミ・ロース・タン・ホルモン。それぞれの部位が持つ歴史、脂の融点、食感の違いとベストな焼き加減を徹底解説。</p>
+      </div>
+      <a href="meat.html" class="btn">部位図鑑を開く →</a>
+    </article>
+
+    <article class="card">
+      <div>
+        <h3>🍚 名脇役・サイドメニュー</h3>
+        <p>白米はもはや主役！キムチ・ナムル・サンチュの前菜陣から、ビビンバ・クッパ・冷麺・スープまで、焼肉の宇宙を完成させる仲間たち。</p>
+      </div>
+      <a href="side.html" class="btn">サイドメニューを見る →</a>
+    </article>
+
+    <article class="card">
+      <div>
+        <h3>🔥 極上の
