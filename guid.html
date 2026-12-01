@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>極上の焼き方・作法｜網の上の宇宙</title>
+<style>
+  :root {
+    --bg-dark: #120907;
+    --bg-card: #1f100c;
+    --fire-red: #d92b2b;
+    --ember-orange: #f26419;
+    --gold-fat: #f6ae2d;
+    --text-main: #f5ebe6;
+    --text-muted: #c4b2aa;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    line-height: 1.8;
+  }
+  header {
+    background: linear-gradient(180deg, #3b0d06 0%, var(--bg-dark) 100%);
+    border-bottom: 2px solid var(--fire-red);
+    padding: 2.2rem 1.5rem 1.5rem;
+    text-align: center;
+  }
+  header h1 { font-size: 2rem; color: #fff; text-shadow: 0 0 15px rgba(242, 100, 25, 0.7); }
+  nav {
+    background-color: #1a0b08;
+    border-bottom: 1px solid #3d1c14;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+  nav a {
+    display: block;
+    padding: 1rem 1.4rem;
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: bold;
+  }
+  nav a:hover, nav a.active { background-color: var(--fire-red); color: #fff; }
+  main { max-width: 960px; margin: 0 auto; padding: 2rem 1.5rem; }
+  .breadcrumb { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem; }
+  .breadcrumb a { color: var(--gold-fat); text-decoration: none; }
+  .section-box {
+    background-color: var(--bg-card);
+    border: 1px solid #3d1c14;
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+  }
+  .section-box h2 {
+    color: var(--gold-fat);
+    font-size: 1.45rem;
+    margin-bottom: 1rem;
+    border-left: 5px solid var(--ember-orange);
+    padding-left: 0.8rem;
+  }
+  .order-flow {
+    list-style: none;
+    counter-reset: step-counter;
+  }
+  .order-flow li {
+    counter-increment: step-counter;
+    position: relative;
+    padding-left: 3rem;
+    margin-bottom: 1.4rem;
+  }
+  .order-flow li::before {
+    content: counter(step-counter);
+    position: absolute;
+    left: 0;
+    top: 0.1rem;
+    width: 2rem;
+    height: 2rem;
+    background-color: var(--fire-red);
+    color: #fff;
+    font-weight: bold;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 2rem;
+  }
+  .order-flow strong { color: var(--ember-orange); font-size: 1.1rem; display: block; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    font-size: 0.95rem;
+  }
+  th, td {
+    border: 1px solid #4a1e13;
+    padding: 0.85rem;
+    text-align: left;
+  }
+  th {
+    background-color: #2e130c;
+    color: var(--gold-fat);
+  }
+  tr:nth-child(even) { background-color: #180c09; }
+  .philosophy {
+    background: radial-gradient(circle at bottom right, #38130a, #170a07);
+    border: 1px solid var(--fire-red);
+    border-radius: 8px;
+    padding: 2rem;
+    text-align: center;
+  }
+  .philosophy h2 { color: #fff; margin-bottom: 1rem; }
+  .next-nav {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 3rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .btn {
+    background: linear-gradient(90deg, var(--fire-red), var(--ember-orange));
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+  }
+  footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    border-top: 1px solid #331710;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>極上の焼き方・作法</h1>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="index.html">トップ（焼肉宣言）</a></li>
+    <li><a href="meat.html">お肉の部位図鑑</a></li>
+    <li><a href="side.html">名脇役・サイドメニュー</a></li>
+    <li><a href="guide.html" class="active">極上の焼き方・作法</a></li>
+  </ul>
+</nav>
+
+<main>
+  <div class="breadcrumb"><a href="index.html">トップ</a> &gt; 極上の焼き方・作法</div>
+
+  <section class="section-box">
+    <h2>焼肉のコースを組み立てる「食べ順の黄金律」</h2>
+    <p style="margin-bottom: 1.5rem;">同じお肉でも、食べる順番ひとつで感動の深さは劇的に変わる。網を汚さず、味覚を疲れさせない王道のストーリーを描こう。</p>
+    <ol class="order-flow">
+      <li>
+        <strong>序章：キムチ・ナムル・スープで胃を整える</strong>
+        いきなり肉を焼く前に、まずは野菜と温かいスープで胃腸を温め、食欲のエンジンを始動させる。
+      </li>
+      <li>
+        <strong>第一幕：タン塩・塩ロース（あっさり塩味）</strong>
+        網が一番きれいな状態のうちに、繊細な塩味の肉を焼く。タレの焦げ付きがないため、タンや赤身本来の香りがストレートに楽しめる。
+      </li>
+      <li>
+        <strong>第二幕：ハラミ・カルビ（王道のタレ味 × 白米）</strong>
+        ここでついに白米とサンチュを召喚！甘い醤油ダレが網の上で焦げる香ばしさを纏いながら、肉の旨味と米の甘みを全力で堪能するクライマックス。
+      </li>
+      <li>
+        <strong>第三幕：ホルモン（味噌ダレ・濃厚脂）</strong>
+        タレで網が育ってきた終盤はホルモンの出番。脂が落ちて炎が上がったら、氷や網の端への避難で火力をコントロールする腕の見せ所。
+      </li>
+      <li>
+        <strong>終章：冷麺・クッパで余韻を締めくくる</strong>
+        熱い戦いのあとは、冷麺の清涼感またはクッパの優しい旨味で締めくくり、幸福な余韻に浸る。
+      </li>
+    </ol>
+  </section>
+
+  <section class="section-box">
+    <h2>火加減と網の使い分けマップ</h2>
+    <p>炭火やロースターの網は、場所によって温度が異なる。場所ごとの特性を活かすのが焼き師の条件だ。</p>
+    <table>
+      <thead>
+        <tr>
+          <th>網のエリア</th>
+          <th>温度帯</th>
+          <th>向いているお肉・使い方</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>中央エリア</strong></td>
+          <td>強火（高温）</td>
+          <td>薄切りロース、タン塩など、短時間で表面に香ばしい焼き色をつけたい肉。</td>
+        </tr>
+        <tr>
+          <td><strong>中間エリア</strong></td>
+          <td>中火（安定）</td>
+          <td>カルビ、ハラミなど、脂を適度に落としながら中までふっくら火を通したい主力部位。</td>
+        </tr>
+        <tr>
+          <td><strong>外周エリア</strong></td>
+          <td>弱火（保温・避難）</td>
+          <td>厚切り肉をじっくり休ませる場所、または炎が上がった際の緊急避難ゾーン。</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="philosophy">
+    <h2>「肉をひっくり返すのは、一度だけ」の真実</h2>
+    <p>
+      何度も肉を裏返すと、せっかく表面に閉じ込めようとした肉汁が逃げ、温度も下がってしまう。片面に美しい焼き色がつき、表面にうっすらと肉汁の粒が浮かび上がってくるまで、じっと我慢して待つこと。その「待つ時間」さえも、焼肉という愛おしい儀式の一部なのだ。
+    </p>
+  </section>
+
+  <div class="next-nav">
+    <a href="side.html" class="btn">← 前へ：名脇役・サイドメニュー</a>
+    <a href="index.html" class="btn">トップ（焼肉宣言）へ戻る 🏠</a>
+  </div>
+</main>
+
+<footer>
+  <p>網の上の宇宙 - YAKINIKU PASSION ARCHIVE</p>
+</footer>
+
+</body>
+</html>
